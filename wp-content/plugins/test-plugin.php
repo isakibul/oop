@@ -8,5 +8,5 @@
 add_filter('the_content', 'test_plugin_modify_content');
 
 function test_plugin_modify_content($content) {
-    return $content . '<p>This content was modified using Test Plugin.</p>';
+    return $content . '<p>This content was modified using Test Plugin in the file.</p>';
 }
