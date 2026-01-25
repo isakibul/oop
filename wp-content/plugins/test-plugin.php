@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin name: Test Plugin
- * Description: A simple test plugin for demonstration purposes.
+ * Description: A simple test plugin for test purposes.
  * Version: 1.0.0
  */
 
