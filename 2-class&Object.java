@@ -2,11 +2,6 @@
  * Demonstrates the concept of Class and Object in Java.
  */
 public class ClassAndObjectDemo {
-    /**
-     * Entry point of the program
-     * @param {String[]} args - command line arguments
-     * @returns {void}
-     */
     public static void main(String[] args) {
         /**
          * Creating first object of Student class

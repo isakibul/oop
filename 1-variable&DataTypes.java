@@ -14,12 +14,7 @@ public class VariablesAndDataTypes {
      * @type {String}
      */
     static String staticVar = "I am static";
-
-    /**
-     * Main method - entry point of Java program
-     * @param {String[]} args - command line arguments
-     * @returns {void}
-     */
+    
     public static void main(String[] args) {
         /**
          * Local variable (inside method)
